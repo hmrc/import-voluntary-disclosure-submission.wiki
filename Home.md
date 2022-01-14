@@ -7,7 +7,7 @@ This is the backend service for the IVD frontend. It provides endpoints to the d
 ### Service manager
 sm --start IMPORT_VOLUNTARY_DISCLOSURE_SUBMISSION -r
 ### Locally
-sbt run or 
+sbt run or
 sbt 'run 7951'
 
 ## Endpoints
