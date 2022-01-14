@@ -22,3 +22,15 @@ The following endpoints are implemented:
 
 * **POST        /update-case**              
   endpoint for creating a new submission (make downstream call to EIS Update case)
+
+## Downstream services
+The following downstream services are used:
+
+* **File Transmission Synchronous**
+  used to make the transfer of the user supporting documentation files, through EIS to Documentum
+
+* **EIS MDG**
+  used for access to MDG SUB09 to retrieve the known EORI details
+
+* **EIS CPR**
+  used to submit new and updated cases through to the Pega CMS service
